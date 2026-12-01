@@ -10,9 +10,9 @@ Bot ligero y modular construido en **Python (`discord.py`)** enfocado en la prot
 ## 🚀 Instalación y Uso
 1. Clona el repositorio:
 
-```bash
-git clone https://github.com/kurcof/discord-security-bot.git
-cd discord-security-bot
+   ```bash
+   git clone https://github.com/kurcof/discord-security-bot.git
+   cd discord-security-bot
 ```
 2. Instala las dependencias:
 
