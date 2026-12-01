@@ -14,3 +14,21 @@ Bot ligero y modular construido en **Python (`discord.py`)** enfocado en la prot
 git clone https://github.com/kurcof/discord-security-bot.git
 cd discord-security-bot
 ```
+2. Instala las dependencias:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Ejecuta el bot desde la terminal:
+   
+   ```bash
+   DISCORD_TOKEN=tu_token_de_discord_aqui
+   ```
+
+4. Configura la ruta de la base de datos en un archivo `.env` (opcional):
+
+   ```bash
+   python bot.py
+   ```
+
