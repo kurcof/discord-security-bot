@@ -20,13 +20,13 @@ Bot ligero y modular construido en **Python (`discord.py`)** enfocado en la prot
    pip install -r requirements.txt
    ```
 
-3. Ejecuta el bot desde la terminal:
+3. Configura el token del bot en un archivo `.env`:
    
    ```bash
    DISCORD_TOKEN=tu_token_de_discord_aqui
    ```
 
-4. Configura la ruta de la base de datos en un archivo `.env` (opcional):
+4. Ejecuta el bot desde la terminal:
 
    ```bash
    python bot.py
